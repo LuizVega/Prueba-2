@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - PixelForge Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #6366f1;
+            ring: 2px;
+            --tw-ring-color: rgba(99, 102, 241, 0.2);
+        }
+    </style>
+    <link id="all-fonts-link-font-geist" rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;display=swap">
+    <style id="all-fonts-style-font-geist">
+        .font-geist {
+            font-family: 'Geist', sans-serif !important;
+        }
+    </style>
+</head>
+
+<body class="min-h-full antialiased text-gray-900 bg-gray-50">
+    <div class="spline-container fixed top-0 w-full h-screen -z-10">
+        <iframe src="https://my.spline.design/flowingribbon-TlkEaNrvCCNZuJBNJN3LXpRF" frameborder="0" width="100%"
+            height="100%" loading="lazy"></iframe>
+    </div>
+
+    <!-- Navigation -->
+    <header class="bg-transparent sticky top-0 z-50 transition-all duration-300" id="main-header">
+        <nav class="flex max-w-7xl lg:px-8 mx-auto pt-6 px-4 pb-6 items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <a href="index.html" class="text-xl font-bold tracking-tight font-geist">PixelForge</a>
+            </div>
+            <button id="mobile-toggle" class="lg:hidden rounded-lg p-2 hover:bg-white/20 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-menu w-6 h-6">
+                    <path d="M4 12h16"></path>
+                    <path d="M4 18h16"></path>
+                    <path d="M4 6h16"></path>
+                </svg>
+            </button>
+            <ul id="nav-links"
+                class="fixed inset-0 z-40 hidden flex-col gap-8 lg:static lg:flex lg:flex-row lg:bg-transparent lg:gap-8 lg:backdrop-blur-none bg-white/95 backdrop-blur-md items-center justify-center">
+                <li><a href="index.html"
+                        class="text-base font-medium hover:text-indigo-600 transition-colors duration-200 font-geist">Inicio</a>
+                </li>
+                <li><a href="portfolio.html"
+                        class="text-base font-medium hover:text-indigo-600 transition-colors duration-200 font-geist">Portafolio</a>
+                </li>
+                <li><a href="services.html"
+                        class="text-base font-medium hover:text-indigo-600 transition-colors duration-200 font-geist">Servicios</a>
+                </li>
+                <li><a href="about.html"
+                        class="hover:text-indigo-600 transition-colors duration-200 text-base font-medium font-geist">Nosotros</a>
+                </li>
+                <li><a href="contact.html"
+                        class="text-indigo-600 transition-colors duration-200 text-base font-semibold font-geist">Contacto</a>
+                </li>
+            </ul>
+            <button onclick="window.location.href='contact.html'"
+                class="hidden lg:flex gap-2 text-sm font-medium text-white font-geist rounded-full pt-3 pr-6 pb-3 pl-6 shadow-lg items-center justify-center hover:scale-105 transition-transform duration-200"
+                style="position: relative; width: 160px; height: 55px; border-radius: 45px; border: none; background-color: rgb(151, 95, 255); box-shadow: 0px 10px 10px rgb(210, 187, 253) inset, 0px 5px 10px rgba(5, 5, 5, 0.212), 0px -10px 10px rgb(124, 54, 255) inset; cursor: pointer;">
+                Iniciar Proyecto
+            </button>
+        </nav>
+    </header>
+
+    <main class="mx-auto max-w-7xl px-4 py-12 lg:px-8">
+        <div class="mb-16 fade-in">
+            <h1 class="text-4xl md:text-6xl font-bold font-geist tracking-tight text-gray-900 mb-6">Pongámonos en
+                contacto</h1>
+            <p class="text-xl text-gray-600 font-light max-w-2xl">Estamos listos para escuchar tu próxima gran idea y
+                convertirla en una realidad digital sorprendente.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-24 px-5">
+            <!-- Contact Form -->
+            <div class="glass p-10 rounded-[2.5rem] fade-in" style="animation-delay: 0.1s">
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name"
+                                class="block text-sm font-medium text-gray-700 mb-2 font-geist">Nombre</label>
+                            <input type="text" id="name"
+                                class="w-full px-4 py-3 rounded-xl bg-white/50 border border-gray-200 focus:bg-white transition-all font-light"
+                                placeholder="Tu nombre">
+                        </div>
+                        <div>
+                            <label for="email"
+                                class="block text-sm font-medium text-gray-700 mb-2 font-geist">Email</label>
+                            <input type="email" id="email"
+                                class="w-full px-4 py-3 rounded-xl bg-white/50 border border-gray-200 focus:bg-white transition-all font-light"
+                                placeholder="tu@email.com">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="subject"
+                            class="block text-sm font-medium text-gray-700 mb-2 font-geist">Asunto</label>
+                        <select id="subject"
+                            class="w-full px-4 py-3 rounded-xl bg-white/50 border border-gray-200 focus:bg-white transition-all font-light appearance-none">
+                            <option>Nuevo Proyecto</option>
+                            <option>Servicios Especializados</option>
+                            <option>Colaboración</option>
+                            <option>Otro</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="message"
+                            class="block text-sm font-medium text-gray-700 mb-2 font-geist">Mensaje</label>
+                        <textarea id="message" rows="5"
+                            class="w-full px-4 py-3 rounded-xl bg-white/50 border border-gray-200 focus:bg-white transition-all font-light"
+                            placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                    </div>
+                    <button type="submit"
+                        class="w-full py-4 bg-indigo-600 text-white rounded-xl font-medium hover:bg-indigo-700 transition-all shadow-lg hover:shadow-indigo-200">Enviar
+                        Mensaje</button>
+                </form>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="flex flex-col justify-between py-8 fade-in" style="animation-delay: 0.2s">
+                <div class="space-y-12">
+                    <div>
+                        <h3 class="text-sm font-bold uppercase tracking-widest text-indigo-600 mb-6 font-geist">
+                            Información de Contacto</h3>
+                        <div class="space-y-6">
+                            <a href="mailto:hola@pixelforge.studio" class="flex items-center gap-4 group">
+                                <div
+                                    class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center text-gray-400 group-hover:text-indigo-600 group-hover:bg-indigo-50 transition-all shadow-sm">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-mail">
+                                        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                    </svg>
+                                </div>
+                                <span
+                                    class="text-lg text-gray-600 font-light group-hover:text-gray-900 transition-colors">hola@pixelforge.studio</span>
+                            </a>
+                            <div class="flex items-center gap-4 group">
+                                <div
+                                    class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center text-gray-400 shadow-sm">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-map-pin">
+                                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <span class="text-lg text-gray-600 font-light">Calle Creativa #123, Ciudad
+                                    Digital</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-sm font-bold uppercase tracking-widest text-indigo-600 mb-6 font-geist">Síguenos
+                        </h3>
+                        <div class="flex gap-4">
+                            <a href="#"
+                                class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-gray-400 hover:text-indigo-600 hover:bg-indigo-50 transition-all shadow-sm">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-linkedin">
+                                    <path
+                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                    </path>
+                                    <rect width="4" height="12" x="2" y="9"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                            </a>
+                            <a href="#"
+                                class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-gray-400 hover:text-indigo-600 hover:bg-indigo-50 transition-all shadow-sm">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-instagram">
+                                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                                    <path d="m16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                                </svg>
+                            </a>
+                            <a href="#"
+                                class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-gray-400 hover:text-indigo-600 hover:bg-indigo-50 transition-all shadow-sm">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-twitter">
+                                    <path
+                                        d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z">
+                                    </path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 text-sm text-gray-400 font-light">
+                    © 2024 PixelForge Studio. Todos los derechos reservados.
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const navLinks = document.getElementById('nav-links');
+        mobileToggle.addEventListener('click', () => navLinks.classList.toggle('hidden'));
+
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) header.classList.add('glass', 'shadow-sm');
+            else header.classList.remove('glass', 'shadow-sm');
+        });
+
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('¡Gracias! Tu mensaje ha sido enviado (demo).');
+        });
+    </script>
+</body>
+
+</html>

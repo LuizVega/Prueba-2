@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros - PixelForge Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+    <link id="all-fonts-link-font-geist" rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;display=swap">
+    <style id="all-fonts-style-font-geist">
+        .font-geist {
+            font-family: 'Geist', sans-serif !important;
+        }
+    </style>
+</head>
+
+<body class="min-h-full antialiased text-gray-900 bg-gray-50">
+    <div class="spline-container fixed top-0 w-full h-screen -z-10">
+        <iframe src="https://my.spline.design/flowingribbon-TlkEaNrvCCNZuJBNJN3LXpRF" frameborder="0" width="100%"
+            height="100%" loading="lazy"></iframe>
+    </div>
+
+    <!-- Navigation -->
+    <header class="bg-transparent sticky top-0 z-50 transition-all duration-300" id="main-header">
+        <nav class="flex max-w-7xl lg:px-8 mx-auto pt-6 px-4 pb-6 items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <a href="index.html" class="text-xl font-bold tracking-tight font-geist">PixelForge</a>
+            </div>
+            <button id="mobile-toggle" class="lg:hidden rounded-lg p-2 hover:bg-white/20 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-menu w-6 h-6">
+                    <path d="M4 12h16"></path>
+                    <path d="M4 18h16"></path>
+                    <path d="M4 6h16"></path>
+                </svg>
+            </button>
+            <ul id="nav-links"
+                class="fixed inset-0 z-40 hidden flex-col gap-8 lg:static lg:flex lg:flex-row lg:bg-transparent lg:gap-8 lg:backdrop-blur-none bg-white/95 backdrop-blur-md items-center justify-center">
+                <li><a href="index.html"
+                        class="text-base font-medium hover:text-indigo-600 transition-colors duration-200 font-geist">Inicio</a>
+                </li>
+                <li><a href="portfolio.html"
+                        class="text-base font-medium hover:text-indigo-600 transition-colors duration-200 font-geist">Portafolio</a>
+                </li>
+                <li><a href="services.html"
+                        class="text-base font-medium hover:text-indigo-600 transition-colors duration-200 font-geist">Servicios</a>
+                </li>
+                <li><a href="about.html"
+                        class="text-indigo-600 transition-colors duration-200 text-base font-semibold font-geist">Nosotros</a>
+                </li>
+                <li><a href="contact.html"
+                        class="hover:text-indigo-600 transition-colors duration-200 text-base font-medium font-geist">Contacto</a>
+                </li>
+            </ul>
+            <button onclick="window.location.href='contact.html'"
+                class="hidden lg:flex gap-2 text-sm font-medium text-white font-geist rounded-full pt-3 pr-6 pb-3 pl-6 shadow-lg items-center justify-center hover:scale-105 transition-transform duration-200"
+                style="position: relative; width: 160px; height: 55px; border-radius: 45px; border: none; background-color: rgb(151, 95, 255); box-shadow: 0px 10px 10px rgb(210, 187, 253) inset, 0px 5px 10px rgba(5, 5, 5, 0.212), 0px -10px 10px rgb(124, 54, 255) inset; cursor: pointer;">
+                Iniciar Proyecto
+            </button>
+        </nav>
+    </header>
+
+    <main class="mx-auto max-w-7xl px-4 py-12 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24 fade-in">
+            <div>
+                <h1 class="text-4xl md:text-6xl font-bold font-geist tracking-tight text-gray-900 mb-8 leading-tight">
+                    Forjando el futuro de la <span class="text-indigo-600">creatividad digital</span>.</h1>
+                <p class="text-xl text-gray-600 font-light mb-8 leading-relaxed">En PixelForge Studio, no solo
+                    construimos sitios web; forjamos experiencias digitales que redefinen cómo las marcas interactúan
+                    con el mundo. Nuestra pasión es la intersección entre el diseño impecable y la tecnología de
+                    vanguardia.</p>
+                <div class="grid grid-cols-2 gap-8">
+                    <div>
+                        <span class="text-4xl font-bold text-gray-900 block font-geist">10+</span>
+                        <span class="text-sm text-gray-500 font-medium">Años de Experiencia</span>
+                    </div>
+                    <div>
+                        <span class="text-4xl font-bold text-gray-900 block font-geist">250+</span>
+                        <span class="text-sm text-gray-500 font-medium">Clientes Felices</span>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="absolute -inset-4 bg-indigo-100 rounded-[3rem] -rotate-3 z-0"></div>
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1000&q=80"
+                    alt="Nuestro equipo en acción"
+                    class="relative z-10 rounded-[2.5rem] shadow-2xl object-cover aspect-[4/5]">
+            </div>
+        </div>
+
+        <div class="mb-24">
+            <h2 class="text-3xl font-bold font-geist mb-12 text-center text-gray-900">Nuestros Valores</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-5">
+                <div class="glass p-8 rounded-3xl text-center">
+                    <div
+                        class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-xl flex items-center justify-center mx-auto mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-heart">
+                            <path
+                                d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Empatía</h3>
+                    <p class="text-gray-600 font-light">Entendemos profundamente a los usuarios para crear soluciones
+                        que realmente resuelvan sus necesidades.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl text-center">
+                    <div
+                        class="w-12 h-12 bg-cyan-50 text-cyan-600 rounded-xl flex items-center justify-center mx-auto mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-zap">
+                            <path d="M4 14.89 14.89 4 11.51 9.4 16 11.5 5.11 22.39 8.49 16.99 4 14.89Z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Innovación</h3>
+                    <p class="text-gray-600 font-light">Siempre estamos en la frontera de lo posible, explorando nuevas
+                        tecnologías y métodos creativos.</p>
+                </div>
+                <div class="glass p-8 rounded-3xl text-center">
+                    <div
+                        class="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center mx-auto mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-shield-check">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+                            <path d="m9 12 2 2 4-4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Integridad</h3>
+                    <p class="text-gray-600 font-light">La transparencia y la honestidad son los pilares de cada
+                        relación que construimos con nuestros clientes.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="mx-auto max-w-7xl px-4 pb-12 lg:px-8">
+        <div class="glass border-neutral-100 py-12 px-6 md:px-12 rounded-3xl text-center">
+            <h2 class="text-3xl font-bold font-geist mb-4 text-gray-900">¿Quieres unirte a nuestra historia?</h2>
+            <button onclick="window.location.href='contact.html'"
+                class="px-10 py-4 bg-indigo-600 text-white rounded-full font-medium hover:bg-indigo-700 transition-all hover:scale-105 shadow-lg">Trabajemos
+                juntos</button>
+            <div class="mt-12 pt-8 border-t border-gray-200/50 text-sm text-gray-400 font-light">
+                © 2024 PixelForge Studio. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const navLinks = document.getElementById('nav-links');
+        mobileToggle.addEventListener('click', () => navLinks.classList.toggle('hidden'));
+
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) header.classList.add('glass', 'shadow-sm');
+            else header.classList.remove('glass', 'shadow-sm');
+        });
+    </script>
+</body>
+
+</html>

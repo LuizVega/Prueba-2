@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - PixelForge Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+    <link id="all-fonts-link-font-geist" rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;display=swap">
+    <style id="all-fonts-style-font-geist">
+        .font-geist {
+            font-family: 'Geist', sans-serif !important;
+        }
+    </style>
+</head>
+
+<body class="min-h-full antialiased text-gray-900 bg-gray-50">
+    <div class="spline-container fixed top-0 w-full h-screen -z-10">
+        <iframe src="https://my.spline.design/flowingribbon-TlkEaNrvCCNZuJBNJN3LXpRF" frameborder="0" width="100%"
+            height="100%" loading="lazy"></iframe>
+    </div>
+
+    <!-- Navigation -->
+    <header class="bg-transparent sticky top-0 z-50 transition-all duration-300" id="main-header">
+        <nav class="flex max-w-7xl lg:px-8 mx-auto pt-6 px-4 pb-6 items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <a href="index.html" class="text-xl font-bold tracking-tight font-geist">PixelForge</a>
+            </div>
+            <button id="mobile-toggle" class="lg:hidden rounded-lg p-2 hover:bg-white/20 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-menu w-6 h-6">
+                    <path d="M4 12h16"></path>
+                    <path d="M4 18h16"></path>
+                    <path d="M4 6h16"></path>
+                </svg>
+            </button>
+            <ul id="nav-links"
+                class="fixed inset-0 z-40 hidden flex-col gap-8 lg:static lg:flex lg:flex-row lg:bg-transparent lg:gap-8 lg:backdrop-blur-none bg-white/95 backdrop-blur-md items-center justify-center">
+                <li><a href="index.html"
+                        class="text-base font-medium hover:text-indigo-600 transition-colors duration-200 font-geist">Inicio</a>
+                </li>
+                <li><a href="portfolio.html"
+                        class="text-indigo-600 transition-colors duration-200 text-base font-semibold font-geist">Portafolio</a>
+                </li>
+                <li><a href="services.html"
+                        class="text-base font-medium hover:text-indigo-600 transition-colors duration-200 font-geist">Servicios</a>
+                </li>
+                <li><a href="about.html"
+                        class="hover:text-indigo-600 transition-colors duration-200 text-base font-medium font-geist">Nosotros</a>
+                </li>
+                <li><a href="contact.html"
+                        class="hover:text-indigo-600 transition-colors duration-200 text-base font-medium font-geist">Contacto</a>
+                </li>
+            </ul>
+            <button onclick="window.location.href='contact.html'"
+                class="hidden lg:flex gap-2 text-sm font-medium text-white font-geist rounded-full pt-3 pr-6 pb-3 pl-6 shadow-lg items-center justify-center hover:scale-105 transition-transform duration-200"
+                style="position: relative; width: 160px; height: 55px; border-radius: 45px; border: none; background-color: rgb(151, 95, 255); box-shadow: 0px 10px 10px rgb(210, 187, 253) inset, 0px 5px 10px rgba(5, 5, 5, 0.212), 0px -10px 10px rgb(124, 54, 255) inset; cursor: pointer;">
+                Iniciar Proyecto
+            </button>
+        </nav>
+    </header>
+
+    <main class="mx-auto max-w-7xl px-4 py-12 lg:px-8">
+        <div class="mb-12 fade-in">
+            <h1 class="text-4xl md:text-6xl font-bold font-geist tracking-tight text-gray-900 mb-4">Nuestro Trabajo</h1>
+            <p class="text-xl text-gray-600 font-light max-w-2xl">Una selección de proyectos donde la creatividad se
+                encuentra con la tecnología para transformar negocios.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Project 1 -->
+            <article
+                class="group relative overflow-hidden rounded-3xl bg-white shadow-sm hover:shadow-xl transition-all duration-300 fade-in"
+                style="animation-delay: 0.1s">
+                <div class="aspect-video overflow-hidden">
+                    <img src="https://cdn.midjourney.com/7277ca39-c0ba-4045-b7f5-f2ae4aff372c/0_2.png" alt="Proyecto 1"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                </div>
+                <div class="p-8">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <span
+                                class="text-xs font-semibold uppercase tracking-wider text-indigo-600 font-geist">E-commerce</span>
+                            <h3 class="text-2xl font-bold font-geist mt-1">Luxe Aura</h3>
+                        </div>
+                        <button
+                            class="h-10 w-10 flex items-center justify-center rounded-full bg-gray-50 group-hover:bg-indigo-600 group-hover:text-white transition-colors duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-arrow-up-right">
+                                <path d="M7 7h10v10"></path>
+                                <path d="M7 17 17 7"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <p class="text-gray-600 font-light">Rediseño completo de la experiencia de compra para una marca de
+                        joyería de lujo.</p>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article
+                class="group relative overflow-hidden rounded-3xl bg-white shadow-sm hover:shadow-xl transition-all duration-300 fade-in"
+                style="animation-delay: 0.2s">
+                <div class="aspect-video overflow-hidden">
+                    <img src="https://cdn.midjourney.com/4f451a3a-9360-4c27-abdb-e5bb725db2c1/0_0.png?w=800&q=80"
+                        alt="Proyecto 2"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                </div>
+                <div class="p-8">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <span
+                                class="text-xs font-semibold uppercase tracking-wider text-cyan-600 font-geist">SaaS</span>
+                            <h3 class="text-2xl font-bold font-geist mt-1">Nexus Flow</h3>
+                        </div>
+                        <button
+                            class="h-10 w-10 flex items-center justify-center rounded-full bg-gray-50 group-hover:bg-cyan-600 group-hover:text-white transition-colors duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-arrow-up-right">
+                                <path d="M7 7h10v10"></path>
+                                <path d="M7 17 17 7"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <p class="text-gray-600 font-light">Plataforma de gestión de proyectos con visualización de datos en
+                        tiempo real.</p>
+                </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article
+                class="group relative overflow-hidden rounded-3xl bg-white shadow-sm hover:shadow-xl transition-all duration-300 fade-in"
+                style="animation-delay: 0.3s">
+                <div class="aspect-video overflow-hidden">
+                    <img src="https://cdn.midjourney.com/05138b3b-da48-4fbc-969f-092fc8d5895a/0_3.png?w=800&q=80"
+                        alt="Proyecto 3"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                </div>
+                <div class="p-8">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 font-geist">App
+                                Mobile</span>
+                            <h3 class="text-2xl font-bold font-geist mt-1">ZenSpace</h3>
+                        </div>
+                        <button
+                            class="h-10 w-10 flex items-center justify-center rounded-full bg-gray-50 group-hover:bg-emerald-600 group-hover:text-white transition-colors duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-arrow-up-right">
+                                <path d="M7 7h10v10"></path>
+                                <path d="M7 17 17 7"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <p class="text-gray-600 font-light">Aplicación de meditación y bienestar con sonidos ambientales
+                        inmersivos.</p>
+                </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article
+                class="group relative overflow-hidden rounded-3xl bg-white shadow-sm hover:shadow-xl transition-all duration-300 fade-in"
+                style="animation-delay: 0.4s">
+                <div class="aspect-video overflow-hidden">
+                    <img src="https://cdn.midjourney.com/9e1f49aa-35a6-40f5-81ef-5785d6e3b791/0_0.png?w=800&q=80"
+                        alt="Proyecto 4"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                </div>
+                <div class="p-8">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <span
+                                class="text-xs font-semibold uppercase tracking-wider text-purple-600 font-geist">Branding</span>
+                            <h3 class="text-2xl font-bold font-geist mt-1">Vortex Labs</h3>
+                        </div>
+                        <button
+                            class="h-10 w-10 flex items-center justify-center rounded-full bg-gray-50 group-hover:bg-purple-600 group-hover:text-white transition-colors duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-arrow-up-right">
+                                <path d="M7 7h10v10"></path>
+                                <path d="M7 17 17 7"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <p class="text-gray-600 font-light">Identidad visual y estrategia de marca para una startup de
+                        inteligencia artificial.</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="mx-auto max-w-7xl px-4 pb-12 lg:px-8">
+        <div class="glass border-neutral-100 py-12 px-6 md:px-12 rounded-3xl">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold font-geist mb-2 text-gray-900">¿Tienes un proyecto en mente?</h2>
+                    <p class="text-gray-600 font-light">Hagamos algo increíble juntos.</p>
+                </div>
+                <div class="flex md:justify-end">
+                    <button onclick="window.location.href='contact.html'"
+                        class="px-8 py-4 bg-indigo-600 text-white rounded-full font-medium hover:bg-indigo-700 transition-colors shadow-lg">Trabajemos
+                        juntos</button>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-gray-200/50 text-center text-sm text-gray-400 font-light">
+                © 2024 PixelForge Studio. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const navLinks = document.getElementById('nav-links');
+        mobileToggle.addEventListener('click', () => navLinks.classList.toggle('hidden'));
+
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) header.classList.add('glass', 'shadow-sm');
+            else header.classList.remove('glass', 'shadow-sm');
+        });
+    </script>
+</body>
+
+</html>

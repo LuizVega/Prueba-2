@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - PixelForge Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+    <link id="all-fonts-link-font-geist" rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;display=swap">
+    <style id="all-fonts-style-font-geist">
+        .font-geist {
+            font-family: 'Geist', sans-serif !important;
+        }
+    </style>
+</head>
+
+<body class="min-h-full antialiased text-gray-900 bg-gray-50">
+    <div class="spline-container fixed top-0 w-full h-screen -z-10">
+        <iframe src="https://my.spline.design/flowingribbon-TlkEaNrvCCNZuJBNJN3LXpRF" frameborder="0" width="100%"
+            height="100%" loading="lazy"></iframe>
+    </div>
+
+    <!-- Navigation -->
+    <header class="bg-transparent sticky top-0 z-50 transition-all duration-300" id="main-header">
+        <nav class="flex max-w-7xl lg:px-8 mx-auto pt-6 px-4 pb-6 items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <a href="index.html" class="text-xl font-bold tracking-tight font-geist">PixelForge</a>
+            </div>
+            <button id="mobile-toggle" class="lg:hidden rounded-lg p-2 hover:bg-white/20 transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-menu w-6 h-6">
+                    <path d="M4 12h16"></path>
+                    <path d="M4 18h16"></path>
+                    <path d="M4 6h16"></path>
+                </svg>
+            </button>
+            <ul id="nav-links"
+                class="fixed inset-0 z-40 hidden flex-col gap-8 lg:static lg:flex lg:flex-row lg:bg-transparent lg:gap-8 lg:backdrop-blur-none bg-white/95 backdrop-blur-md items-center justify-center">
+                <li><a href="index.html"
+                        class="text-base font-medium hover:text-indigo-600 transition-colors duration-200 font-geist">Inicio</a>
+                </li>
+                <li><a href="portfolio.html"
+                        class="text-base font-medium hover:text-indigo-600 transition-colors duration-200 font-geist">Portafolio</a>
+                </li>
+                <li><a href="services.html"
+                        class="text-indigo-600 transition-colors duration-200 text-base font-semibold font-geist">Servicios</a>
+                </li>
+                <li><a href="about.html"
+                        class="hover:text-indigo-600 transition-colors duration-200 text-base font-medium font-geist">Nosotros</a>
+                </li>
+                <li><a href="contact.html"
+                        class="hover:text-indigo-600 transition-colors duration-200 text-base font-medium font-geist">Contacto</a>
+                </li>
+            </ul>
+            <button onclick="window.location.href='contact.html'"
+                class="hidden lg:flex gap-2 text-sm font-medium text-white font-geist rounded-full pt-3 pr-6 pb-3 pl-6 shadow-lg items-center justify-center hover:scale-105 transition-transform duration-200"
+                style="position: relative; width: 160px; height: 55px; border-radius: 45px; border: none; background-color: rgb(151, 95, 255); box-shadow: 0px 10px 10px rgb(210, 187, 253) inset, 0px 5px 10px rgba(5, 5, 5, 0.212), 0px -10px 10px rgb(124, 54, 255) inset; cursor: pointer;">
+                Iniciar Proyecto
+            </button>
+        </nav>
+    </header>
+
+    <main class="mx-auto max-w-7xl px-4 py-12 lg:px-8">
+        <div class="mb-16 fade-in text-center">
+            <h1 class="text-4xl md:text-6xl font-bold font-geist tracking-tight text-gray-900 mb-6">Nuestras Soluciones
+            </h1>
+            <p class="text-xl text-gray-600 font-light max-w-3xl mx-auto">Transformamos ideas complejas en realidades
+                digitales excepcionales a través de un proceso creativo y técnico riguroso.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20 px-10">
+            <!-- Service 1 -->
+            <div class="glass p-10 rounded-3xl hover:shadow-xl transition-all duration-300 fade-in"
+                style="animation-delay: 0.1s">
+                <div class="w-14 h-14 bg-indigo-100 rounded-2xl flex items-center justify-center text-indigo-600 mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-layout">
+                        <rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect>
+                        <line x1="3" x2="21" y1="9" y2="9"></line>
+                        <line x1="9" x2="9" y1="21" y2="9"></line>
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold font-geist mb-4">Diseño UI/UX</h3>
+                <p class="text-gray-600 font-light leading-relaxed mb-6">Creamos interfaces intuitivas y experiencias de
+                    usuario centradas en el humano que no solo se ven bien, sino que funcionan perfectamente.</p>
+                <ul class="space-y-3 text-sm text-gray-500 font-medium">
+                    <li class="flex items-center gap-2">
+                        <div class="w-1.5 h-1.5 rounded-full bg-indigo-400"></div> Investigación de Usuarios
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <div class="w-1.5 h-1.5 rounded-full bg-indigo-400"></div> Wireframing y Prototipado
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <div class="w-1.5 h-1.5 rounded-full bg-indigo-400"></div> Diseño de Interfaz Visual
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="glass p-10 rounded-3xl hover:shadow-xl transition-all duration-300 fade-in"
+                style="animation-delay: 0.2s">
+                <div class="w-14 h-14 bg-cyan-100 rounded-2xl flex items-center justify-center text-cyan-600 mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-code-2">
+                        <path d="m18 16 4-4-4-4"></path>
+                        <path d="m6 8-4 4 4 4"></path>
+                        <path d="m14.5 4-5 16"></path>
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold font-geist mb-4">Desarrollo Web</h3>
+                <p class="text-gray-600 font-light leading-relaxed mb-6">Construimos sitios web rápidos, seguros y
+                    escalables utilizando las tecnologías más modernas como React, Next.js y Tailwind CSS.</p>
+                <ul class="space-y-3 text-sm text-gray-500 font-medium">
+                    <li class="flex items-center gap-2">
+                        <div class="w-1.5 h-1.5 rounded-full bg-cyan-400"></div> Desarrollo Front-end Progresivo
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <div class="w-1.5 h-1.5 rounded-full bg-cyan-400"></div> Sistemas de Gestión de Contenido
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <div class="w-1.5 h-1.5 rounded-full bg-cyan-400"></div> Optimización de Rendimiento
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="glass p-10 rounded-3xl hover:shadow-xl transition-all duration-300 fade-in"
+                style="animation-delay: 0.3s">
+                <div
+                    class="w-14 h-14 bg-emerald-100 rounded-2xl flex items-center justify-center text-emerald-600 mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-sparkles">
+                        <path
+                            d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z">
+                        </path>
+                        <path d="M5 3v4"></path>
+                        <path d="M19 17v4"></path>
+                        <path d="M3 5h4"></path>
+                        <path d="M17 19h4"></path>
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold font-geist mb-4">Estrategia de Marca</h3>
+                <p class="text-gray-600 font-light leading-relaxed mb-6">Ayudamos a las marcas a contar su historia a
+                    través de una identidad visual coherente y una estrategia de comunicación efectiva.</p>
+                <ul class="space-y-3 text-sm text-gray-500 font-medium">
+                    <li class="flex items-center gap-2">
+                        <div class="w-1.5 h-1.5 rounded-full bg-emerald-400"></div> Diseño de Logotipos e Identidad
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <div class="w-1.5 h-1.5 rounded-full bg-emerald-400"></div> Guías de Estilo de Marca
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <div class="w-1.5 h-1.5 rounded-full bg-emerald-400"></div> Posicionamiento de Mercado
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="glass p-10 rounded-3xl hover:shadow-xl transition-all duration-300 fade-in"
+                style="animation-delay: 0.4s">
+                <div class="w-14 h-14 bg-amber-100 rounded-2xl flex items-center justify-center text-amber-600 mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-shopping-cart">
+                        <circle cx="8" cy="21" r="1"></circle>
+                        <circle cx="19" cy="21" r="1"></circle>
+                        <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="text-2xl font-bold font-geist mb-4">E-commerce</h3>
+                <p class="text-gray-600 font-light leading-relaxed mb-6">Optimizamos tus ventas online con soluciones
+                    personalizadas de comercio electrónico que convierten visitantes en clientes leales.</p>
+                <ul class="space-y-3 text-sm text-gray-500 font-medium">
+                    <li class="flex items-center gap-2">
+                        <div class="w-1.5 h-1.5 rounded-full bg-amber-400"></div> Desarrollo en Shopify y Headless
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <div class="w-1.5 h-1.5 rounded-full bg-amber-400"></div> Integración de Pasarelas de Pago
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <div class="w-1.5 h-1.5 rounded-full bg-amber-400"></div> Optimización de Conversión (CRO)
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer class="mx-auto max-w-7xl px-4 pb-12 lg:px-8">
+        <div class="glass border-neutral-100 py-12 px-6 md:px-12 rounded-3xl text-center">
+            <h2 class="text-3xl font-bold font-geist mb-4 text-gray-900">¿Listo para empezar?</h2>
+            <button onclick="window.location.href='contact.html'"
+                class="px-10 py-4 bg-indigo-600 text-white rounded-full font-medium hover:bg-indigo-700 transition-all hover:scale-105 shadow-lg">Contáctanos
+                hoy</button>
+            <div class="mt-12 pt-8 border-t border-gray-200/50 text-sm text-gray-400 font-light">
+                © 2024 PixelForge Studio. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const navLinks = document.getElementById('nav-links');
+        mobileToggle.addEventListener('click', () => navLinks.classList.toggle('hidden'));
+
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) header.classList.add('glass', 'shadow-sm');
+            else header.classList.remove('glass', 'shadow-sm');
+        });
+    </script>
+</body>
+
+</html>
